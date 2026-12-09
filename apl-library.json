@@ -1,20 +1,20 @@
 {
-  "name": "ca9",
-  "package": "ca9",
-  "version": "1.0.0",
-  "title": "مكتبة ca9 — مكتبة ca9 للغة APL للغة APL",
-  "description": "مكتبة ca9 للغة APL. كلمات عربية للغة APL تلف حزمة ca9.",
-  "entry": "ca9_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ca9"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ca9"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ca9"
+ "name": "ca9",
+ "package": "ca9",
+ "version": "1.0.0",
+ "title": "مكتبة ca9 للغة APL",
+ "description": "مكتبة ca9 للغة APL. كلمات عربية للغة APL تلف حزمة ca9.",
+ "entry": "ca9_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ca9"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ca9"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ca9"
 }
